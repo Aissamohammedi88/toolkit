@@ -1,6 +1,4 @@
 name: ⚡ SILICON-INVARIANTS-GATEKEEPER
-
-on:
   push:
     branches: [ "main", "master" ]
   pull_request:
